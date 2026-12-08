@@ -1,0 +1,10 @@
+.git
+.env
+.env.backup
+.env.production
+node_modules
+vendor
+cloudflared.exe
+tunnel.log
+public_url.txt
+storage/logs/*.log

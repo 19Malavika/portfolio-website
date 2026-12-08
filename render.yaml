@@ -6,6 +6,7 @@ services:
     region: oregon
     branch: main
     dockerfilePath: Dockerfile
+    healthCheckPath: /up
     envVars:
       - key: APP_NAME
         value: "Malavika Portfolio"
